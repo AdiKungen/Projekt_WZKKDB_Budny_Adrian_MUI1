@@ -22,7 +22,7 @@ Dzięki integracji bibliotek `Streamlit`, `Scikit-learn`, `Imbalanced-learn` ora
 ## Kluczowe funkcjonalności
 
 1. **Wczytywanie i eksploracja zbioru:**
-   * Obsługa plików w formacie `.csv`.
+   * Obsługa plików w formacie .csv.
    * Automatyczna eliminacja pustych kolumn.
    * Dynamiczny wybór zmiennej decyzyjnej (`target`) oraz podzbioru atrybutów do analizy.
    * Interaktywny podgląd próbek danych i statystyk opisowych (`df.describe()`).
